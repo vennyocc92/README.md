@@ -1,29 +1,21 @@
-# Cursor Setup Portfolio
+# AI Tools Setup Report
 
 ## Tools Installed
 - Cursor IDE
-- Git
-- GitHub
+- Claude Code extension
+- Codex extension
 
 ## Steps Completed
-1. Installed Cursor IDE
-2. Created GitHub account
-3. Created public repository
-4. Attempted to install Claude Code extension
-5. Researched installation documentation
-6. Created project documentation
+- Installed Cursor IDE
+- Installed Claude Code successfully
+- Logged in to Claude Code
+- Tested CLI using `claude --help`
+- Created GitHub repository
+- Connected project to Cursor
 
-## Issues Encountered
+## Issues Faced
+- Claude Code CLI needed PATH setup (resolved)
+- Extension initially not visible in UI (resolved via reload/install)
 
-### Claude Code extension unavailable
-
-I searched for:
-- Claude Code
-- anthropic.claude-code
-- Anthropic
-
-I also attempted installation through the official Anthropic documentation. However, the extension did not appear in Cursor Extensions on my system.
-
-### Resolution
-
-I documented the issue, researched possible causes, and continued with the remaining project requirements.
+## Result
+Setup completed successfully and environment is ready for AI-assisted coding.
